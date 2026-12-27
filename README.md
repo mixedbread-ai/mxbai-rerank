@@ -148,5 +148,5 @@ Contributions are welcome! Please feel free to submit a pull request or report a
 ## Community & Support
 
 - [Discord Community](https://mixedbread.com/redirects/discord)
-- [X/Twitter](https://mixedbread.com/redirects/twitter)
+- [X/Twitter](https://x.com/mixedbreadai)
 - [LinkedIn](https://mixedbread.com/redirects/linked-in)
